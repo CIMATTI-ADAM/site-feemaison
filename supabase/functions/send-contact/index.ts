@@ -7,7 +7,10 @@ const corsHeaders = {
   "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Client-Info, Apikey",
 };
 
-const RECIPIENT_EMAIL = "feemaison.lannion@gmail.com";
+/* const RECIPIENT_EMAIL = "feemaison.lannion@gmail.com"; */
+const RECIPIENT_EMAIL =
+  Deno.env.get("CONTACT_FORM_RECIPIENT") ??
+  "feemaison.lannion@gmail.com";
 
 Deno.serve(async (req: Request) => {
   if (req.method === "OPTIONS") {
