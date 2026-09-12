@@ -28,7 +28,7 @@ export function AboutPage() {
         <div className="absolute inset-0 bg-brown-900/65" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="font-serif text-4xl md:text-5xl text-cream-50 animate-fade-in-up">
-            Catherine, cuisinière à domicile
+            Derrière Fée Maison, il y a ... Catherine
           </h1>
         </div>
       </section>
@@ -41,24 +41,28 @@ export function AboutPage() {
               <h2 className="section-title mb-6">L'histoire de Fée Maison</h2>
               <div className="divider-left" />
               <p className="text-brown-600 leading-relaxed mb-4 text-base md:text-lg">
-                Avec Fée Maison, Catherine cuisine pour votre quotidien ou les moments importants. 
-                Son approche repose sur l'écoute, l'adaptation
-                et le plaisir de préparer des plats simples, généreux et adaptés à chaque occasion.
+                Après avoir monté et tenu le BaO, tarterie et salon de thé à Lannion, 
+                être retournée aux claviers de l'informatique, 
+                j'ai décidé de revenir pleinement à ma passion et cuisiner pour les autres.
+                Avec Fée Maison, je vous aide dans votre quotidien ou vos moments importants,
+                en vous déchargeant des repas. 
+                Mon approche repose sur l'écoute, l'adaptation et le plaisir de vous faire plaisir 
+                en préparant des plats simples, généreux et correspondant à chaque occasion.
               </p>
               <p className="text-brown-600 leading-relaxed mb-4">
-                Chaque prestation est pensée comme un accompagnement personnalisé : Catherine prend
+                Chaque prestation est pensée comme un accompagnement personnalisé : je prends
                 le temps d'échanger avec vous pour comprendre vos habitudes, vos préférences et vos
                 contraintes, afin de vous proposer une cuisine qui vous ressemble.
               </p>
               <p className="text-brown-600 leading-relaxed">
-                I
+                 
               </p>
             </div>
             <div className="order-1 md:order-2">
               <div className="overflow-hidden rounded-2xl shadow-lg aspect-[4/5]">
                 <img
-                  src={aboutImages[1].src}
-                  alt={aboutImages[1].alt}
+                  src={aboutImages[0].src}
+                  alt={aboutImages[0].alt}
                   loading="lazy"
                   className="w-full h-full object-cover"
                 />
@@ -67,6 +71,25 @@ export function AboutPage() {
           </div>
         </div>
       </section>
+
+{/* Galerie about */}
+      <section className="py-20 bg-cream-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {aboutImages.slice(1).map((img) => (
+              <div key={img.src} className="overflow-hidden rounded-xl aspect-[4/3] group">
+                <img
+                  src={img.src}
+                  alt={img.alt}
+                  loading="lazy"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
 
       {/* Parcours et approche */}
       <section className="py-20 md:py-28 bg-section-beige">

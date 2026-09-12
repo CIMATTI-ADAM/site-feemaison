@@ -54,29 +54,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Présentation Catherine */}
-      <section className="py-20 md:py-28 bg-cream-50">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <div className="flex justify-center mb-6">
-            <span className="inline-flex items-center gap-2 px-4 py-2 bg-sage-100 text-sage-700 rounded-full text-sm font-semibold">
-              <Sparkles size={16} /> À votre service
-            </span>
-          </div>
-          <h2 className="section-title mb-6">Derrière Fée Maison, il y a Catherine...</h2>
-          <div className="divider" />
-          <p className="text-lg text-brown-600 leading-relaxed max-w-3xl mx-auto">
-            Catherine imagine et prépare une cuisine familiale, gourmande et
-            adaptée à chaque besoin. Menus du quotidien, anniversaires, séjours bien-être ou
-            séminaires : chaque prestation est pensée sur mesure.
-          </p>
-          <div className="mt-8">
-            <Link to="a-propos" className="inline-flex items-center gap-2 text-terracotta-600 font-semibold hover:text-terracotta-700 transition-colors">
-              En savoir plus <ArrowRight size={16} />
-            </Link>
-          </div>
-        </div>
-      </section>
-
+    
       {/* Deux façons de vous accompagner */}
       <section className="py-20 md:py-28 bg-section-beige">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -177,6 +155,30 @@ export function HomePage() {
         </div>
       </section>
 
+  {/* Présentation Catherine */}
+      <section className="py-20 md:py-28 bg-cream-50">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <div className="flex justify-center mb-6">
+            <span className="inline-flex items-center gap-2 px-4 py-2 bg-sage-100 text-sage-700 rounded-full text-sm font-semibold">
+              <Sparkles size={16} /> À votre service
+            </span>
+          </div>
+          <h2 className="section-title mb-6">Derrière Fée Maison, il y a Catherine...</h2>
+          <div className="divider" />
+          <p className="text-lg text-brown-600 leading-relaxed max-w-3xl mx-auto">
+            Catherine imagine et prépare une cuisine familiale, gourmande et
+            adaptée à chaque besoin. Menus du quotidien, anniversaires, séjours bien-être ou
+            séminaires : chaque prestation est pensée sur mesure.
+          </p>
+          <div className="mt-8">
+            <Link to="a-propos" className="inline-flex items-center gap-2 text-terracotta-600 font-semibold hover:text-terracotta-700 transition-colors">
+              En savoir plus <ArrowRight size={16} />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+
       {/* Témoignages */}
       <TestimonialCarousel />
 
@@ -190,9 +192,14 @@ export function HomePage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
               { src: '/images/photosCC/Chef-assiette_01.jpeg', alt: 'Assiette raffinée et généreuse, cuisine maison' },
-              { src: '/images/photosCC/batch-preparations_05.jpeg', alt: 'Préparation culinaire à domicile avec des produits frais' },
+              { src: '/images/photosCC/CC-service_01.jpeg', alt: 'Service à domicile' },
               { src: '/images/photosCC/Event-buffet_02.jpeg', alt: 'Buffet convivial pour un évènement' },
+              { src: '/images/photosCC/Event-repas_groupe_01.jpeg', alt: 'Repas en buffet pour un groupe' },
+              { src: '/images/photosCC/Event-mignardises_01.jpeg', alt: 'Mignardises gourmandes pour un évènement' },
+              { src: '/images/photosCC/CC-preparations_01.jpeg', alt: 'Repas préparés directement chez vous avec des produits frais' },
+              { src: '/images/photosCC/Chef-assiette_04.jpeg', alt: 'Présentation soignée pour des évènements d\'exception' },
               { src: '/images/photosCC/Event-repas_groupe_02.jpeg', alt: 'Repas de groupe chaleureux' },
+         
             ].map((img) => (
               <div key={img.src} className="overflow-hidden rounded-xl aspect-[4/3] group">
                 <img

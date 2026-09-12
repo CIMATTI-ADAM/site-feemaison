@@ -28,19 +28,28 @@ export const heroImages: Photo[] = [
 // Page À propos — portrait et action de Catherine
 export const aboutImages: Photo[] = [
  {
-    src: '/images/photosCC/CC-portrait_01.jpeg',
+    src: '/images/photosCC/CC-preparations_07.jpeg',
     alt: 'Catherine en cuisine, concentrée sur ses préparations',
     category: 'portrait',
   },
    {
-    src: '/images/photosCC/CC-preparations_08.jpeg',
+    src: '/images/photosCC/CC-preparations_06.jpeg',
     alt: 'Catherine préparant des plats maison avec soin',
     category: 'preparation',
   },
-   
   {
     src: '/images/photosCC/CC-preparations_08.jpeg',
-    alt: 'Catherine en cuisine, concentrée sur ses préparations',
+    alt: 'Catherine en cuisine, chez un client',
+    category: 'preparation',
+  },
+  {
+    src: '/images/photosCC/CC-preparations_09.jpeg',
+    alt: 'Catherine en cuisine, pour une association',
+    category: 'preparation',
+  },
+  {
+    src: '/images/photosCC/CC-preparations_11.jpeg',
+    alt: 'Catherine en cuisine, pour des mignardises',
     category: 'preparation',
   },
 ];
@@ -60,10 +69,11 @@ export const batchcookingImages: Photo[] = [
     category: 'courses',
   },
   {
-    src: '/images/photosCC/batch-preparations_03.jpeg',
-    alt: 'Préparation culinaire à domicile avec des produits frais et de saison',
-    category: 'preparation',
+    src: '/images/photosCC/batch-courses_02.jpeg',
+    alt: 'Sélection de produits frais pour la préparation des repas',
+    category: 'courses',
   },
+ 
   {
     src: '/images/photosCC/batch-plats_prepares_01.jpeg',
     alt: 'Plats préparés à domicile et étiquetés pour la semaine, batchcooking Fée Maison',
@@ -84,7 +94,121 @@ export const batchcookingImages: Photo[] = [
     alt: 'Réfrigérateur rangé avec les repas de la semaine préparés par le batchcooking à domicile',
     category: 'frigo',
   },
-   
+  
+  {
+    src: '/images/photosCC/batch-plats_prepares_02.jpeg',
+    alt: 'Plats préparés à l\'avance et conservés pour la semaine, batchcooking à domicile',
+    category: 'plats',
+  },
+  {
+    src: '/images/photosCC/batch-plats_prepares_03.jpeg',
+    alt: 'Plats préparés à l\'avance et conservés pour la semaine, batchcooking à domicile',
+    category: 'plats',
+  },
+  {
+    src: '/images/photosCC/batch-plats_prepares_04.jpeg',
+    alt: 'Plats variés préparés en batchcooking, repas maison pour toute la famille',
+    category: 'plats',
+  },
+   {
+    src: '/images/photosCC/Gros-plan-plat_01.jpeg',
+    alt: 'Dahl de légumes et lentielles corail',
+    category: 'plats',
+  },
+  {
+    src: '/images/photosCC/Gros-plan-plat_02.jpeg',
+    alt: 'Quiche à la moutarde et aux tomates fraîches et bios',
+    category: 'plats',
+  },
+  {
+    src: '/images/photosCC/batch-preparations_03.jpeg',
+    alt: 'Préparation de plusieurs plats simultanément à domicile',
+    category: 'preparation',
+  },
+  {
+    src: '/images/photosCC/batch-preparations_04.jpeg',
+    alt: 'Préparation de plusieurs plats simultanément à domicile',
+    category: 'preparation',
+  },
+  {
+    src: '/images/photosCC/batch-preparations_05.jpeg',
+    alt: 'Coulisses de la préparation culinaire, cuisine maison à domicile',
+    category: 'preparation',
+  },
+  {
+    src: '/images/photosCC/batch-preparations_06.jpeg',
+    alt: 'Préparation de plats faits maison avec des ingrédients frais',
+    category: 'preparation',
+  },
+  {
+    src: '/images/photosCC/batch-preparations_07.jpeg',
+    alt: 'Cuisinière à domicile préparant des plats de saison',
+    category: 'preparation',
+  },
+  {
+    src: '/images/photosCC/batch-preparations_08.jpeg',
+    alt: 'Préparation culinaire soignée, étapes de cuisson à domicile',
+    category: 'preparation',
+  },
+  {
+    src: '/images/photosCC/batch-preparations_09.jpeg',
+    alt: 'Plats en cours de préparation, pour une association',
+    category: 'preparation',
+  },
+  {
+    src: '/images/photosCC/CC-preparations_01.jpeg',
+    alt: 'Catherine en pleine préparation culinaire, gestes précis et soin',
+    category: 'portrait',
+  },
+  {
+    src: '/images/photosCC/CC-preparations_02.jpeg',
+    alt: 'Catherine en pleine préparation culinaire, gestes précis et soin',
+    category: 'portrait',
+  },
+  {
+    src: '/images/photosCC/CC-preparations_03.jpeg',
+    alt: 'Préparation de plats maison, produits frais et locaux',
+    category: 'portrait',
+  },
+  {
+    src: '/images/photosCC/CC-preparations_04.jpeg',
+    alt: 'Coulisses de la cuisine de Fée Maison, préparation attentive',
+    category: 'portrait',
+  },
+  {
+    src: '/images/photosCC/CC-preparations_05.jpeg',
+    alt: 'Coulisses de la cuisine de Fée Maison, préparation attentive',
+    category: 'portrait',
+  },
+  /*
+  {
+    src: '/images/photosCC/CC-preparations_06.jpeg',
+    alt: 'Coulisses de la cuisine de Fée Maison, préparation attentive',
+    category: 'portrait',
+  },
+  {
+    src: '/images/photosCC/CC-preparations_07.jpeg',
+    alt: 'Catherine cuisinant avec passion, produits de saison',
+    category: 'portrait',
+  },
+  {
+    src: '/images/photosCC/CC-preparations_08.jpeg',
+    alt: 'Préparation soigneuse de plats maison à domicile',
+    category: 'portrait',
+  },
+  {
+    src: '/images/photosCC/CC-preparations_10.jpeg',
+    alt: 'Plats en préparation, cuisine familiale et généreuse',
+    category: 'portrait',
+  },
+  {
+    src: '/images/photosCC/CC-preparations_11.jpeg',
+    alt: 'Gestes de cuisinière à domicile, attention portée aux détails',
+    category: 'portrait',
+  },
+*/
+
+
 ];
 
 // Évènements — buffets, repas de groupe, tables dressées
@@ -99,8 +223,62 @@ export const eventImages: Photo[] = [
     alt: 'Repas de groupe convivial, cuisine sur mesure pour un évènement privé',
     category: 'groupe',
   },
+ {
+    src: '/images/photosCC/Event-repas_groupe_02.jpeg',
+    alt: 'Repas convivial lors d\'un séjour bien-être, cuisine équilibrée et maison',
+    category: 'groupe',
+  },
+   {
+    src: '/images/photosCC/Event-buffet_02.jpeg',
+    alt: 'Un buffet haut en couleurs et entièrement fait maison',
+    category: 'buffet',
+  },
+   {
+    src: '/images/photosCC/Event-buffet_03.jpeg',
+    alt: 'Un buffet haut en couleurs et entièrement fait maison',
+    category: 'buffet',
+  },
+   {
+    src: '/images/photosCC/Event-buffet_04.jpeg',
+    alt: 'Un buffet haut en couleurs et entièrement fait maison',
+    category: 'buffet',
+  },
+  { 
+    src: '/images/photosCC/Event-mignardises_02.jpeg', 
+    alt: 'Mignardises gourmandes pour un évènement' ,
+    category: 'plats',
+  },
+  {
+    src: '/images/photosCC/Event-buffet_05.jpeg',
+    alt: 'Un buffet haut en couleurs et entièrement fait maison',
+    category: 'buffet',
+  },
+   {
+    src: '/images/photosCC/Event-buffet_06.jpeg',
+    alt: 'Un buffet haut en couleurs et entièrement fait maison',
+    category: 'buffet',
+  },
+   {
+    src: '/images/photosCC/Event-buffet_07.jpeg',
+    alt: 'Un buffet haut en couleurs et entièrement fait maison',
+    category: 'buffet',
+  },
+   {
+    src: '/images/photosCC/Event-buffet_08.jpeg',
+    alt: 'Un buffet haut en couleurs et entièrement fait maison',
+    category: 'buffet',
+  },
  
-  
+  {
+    src: '/images/photosCC/Event-repas_groupe_04.jpeg',
+    alt: 'Repas pour un anniversaire, cuisine maison et colorée',
+    category: 'groupe',
+  },
+  {
+    src: '/images/photosCC/Event-repas_groupe_05.jpeg',
+    alt: 'Repas lors d\'une réunion de famille, cuisine équilibrée et maison',
+    category: 'groupe',
+  },
 ];
 
 // Section "Deux façons de vous accompagner" — une image par carte
@@ -117,21 +295,7 @@ export const serviceCardImages = {
 
 // Page Séjours bien-être / yoga — utilise les images de groupe et service
 export const sejourImages: Photo[] = [
-  {
-    src: '/images/photosCC/Event-repas_groupe_02.jpeg',
-    alt: 'Repas convivial lors d\'un séjour bien-être, cuisine équilibrée et maison',
-    category: 'groupe',
-  },
-   {
-    src: '/images/photosCC/Event-buffet_03.jpeg',
-    alt: 'Un buffet haut en couleurs et entièrement fait maison',
-    category: 'groupe',
-  },
-  {
-    src: '/images/photosCC/Event-buffet_05.jpeg',
-    alt: 'Un buffet haut en couleurs et entièrement fait maison',
-    category: 'service',
-  },
+  
 ];
 
 // Galerie — portfolio complet avec toutes les photos de qualité
@@ -166,6 +330,12 @@ export const galleryImages: Photo[] = [
     alt: 'Assiette gourmande et créative, cuisine de cheffe privée à domicile',
     category: 'cheffe_privee',
   },
+  { 
+    src: '/images/photosCC/Event-mignardises_01.jpeg', 
+    alt: 'Mignardises gourmandes pour un évènement' ,
+    category: 'plats',
+  },
+             
   {
     src: '/images/photosCC/batch-plats_prepares_01.jpeg',
     alt: 'Plats préparés à l\'avance et conservés pour la semaine, batchcooking à domicile',
@@ -210,6 +380,7 @@ export const galleryImages: Photo[] = [
     alt: 'Préparation de plats faits maison avec des ingrédients frais',
     category: 'preparation',
   },
+ 
   {
     src: '/images/photosCC/batch-preparations_07.jpeg',
     alt: 'Cuisinière à domicile préparant des plats de saison',
@@ -222,7 +393,7 @@ export const galleryImages: Photo[] = [
   },
   {
     src: '/images/photosCC/batch-preparations_09.jpeg',
-    alt: 'Plats en cours de préparation, cuisine maison et généreuse',
+    alt: 'Plats en cours de préparation, pour une association',
     category: 'preparation',
   },
   {
@@ -234,6 +405,16 @@ export const galleryImages: Photo[] = [
     src: '/images/photosCC/batch-courses_02.jpeg',
     alt: 'Sélection de produits frais pour la préparation des repas',
     category: 'courses',
+  },
+   {
+    src: '/images/photosCC/Gros-plan-plat_01.jpeg',
+    alt: 'Dahl de légumes et lentielles corail',
+    category: 'plats',
+  },
+  {
+    src: '/images/photosCC/Gros-plan-plat_02.jpeg',
+    alt: 'Quiche à la moutarde et aux tomates fraîches et bios',
+    category: 'plats',
   },
   {
     src: '/images/photosCC/CC-preparations_01.jpeg',
@@ -344,22 +525,23 @@ export const galleryImages: Photo[] = [
   },
   {
     src: '/images/photosCC/Event-repas_groupe_01.jpeg',
-    alt: 'Repas de groupe convivial, cuisine sur mesure préparée par Fée Maison',
+    alt: 'Buffet pour une association, cuisine sur mesure préparée par Fée Maison',
     category: 'groupe',
   },
   {
     src: '/images/photosCC/Event-repas_groupe_02.jpeg',
-    alt: 'Table dressée pour un repas de groupe chaleureux, cuisine fait maison',
+    alt: 'Buffet pour un repas de groupe chaleureux, cuisine fait maison',
     category: 'groupe',
   },
-  {
-    src: '/images/photosCC/Event-repas_groupe_03.jpeg',
-    alt: 'Repas de groupe convivial, cuisine sur mesure pour un séjour',
-    category: 'groupe',
-  },
+  
   {
     src: '/images/photosCC/Event-repas_groupe_04.jpeg',
-    alt: 'Table dressée pour un repas de groupe, ambiance chaleureuse',
+    alt: 'Table dressée pour un repas de groupe',
+    category: 'groupe',
+  },
+  {
+    src: '/images/photosCC/Event-repas_groupe_05.jpeg',
+    alt: 'Réunion de famille autour de la table',
     category: 'groupe',
   },
 ];

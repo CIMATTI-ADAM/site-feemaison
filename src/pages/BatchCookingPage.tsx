@@ -105,7 +105,8 @@ export function BatchCookingPage() {
       {/* Galerie batchcooking */}
       <section className="py-20 bg-cream-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+          {/* sur 4 colonnes : md:grid-cols-4 ou sur 3 colonnes : md:grid-cols-3 */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {batchcookingImages.slice(1).map((img) => (
               <div key={img.src} className="overflow-hidden rounded-xl aspect-[4/3] group">
                 <img

@@ -174,7 +174,7 @@ export function ContactForm() {
       <section className="py-16 md:py-24 bg-cream-50">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
-            <h1 className="font-serif text-4xl md:text-5xl text-brown-800 mb-4">Contactez Fée Maison</h1>
+            <h1 className="font-serif text-4xl md:text-5xl text-brown-800 mb-4">Pour contacter Fée Maison</h1>
             <div className="divider" />
             <p className="section-subtitle">
               Décrivez votre projet, Catherine vous répondra pour en discuter.
