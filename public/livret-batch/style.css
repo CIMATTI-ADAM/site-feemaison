@@ -421,13 +421,13 @@ img {
   box-shadow: 0 4px 14px rgba(62, 46, 42, 0.045);
   break-inside: avoid;
   /* Remonte uniquement la légende */
-  transform: translateY(-13mm);
+  transform: translateY(-6mm);
 }
 
 /* nbre de colonnes dans la légende : */
 .legend-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .legend-item {

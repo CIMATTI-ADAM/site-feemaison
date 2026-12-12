@@ -81,13 +81,13 @@ window.menuConfig = {
 
     menuTitle: "Carte des plats",
 
-    season: "Septembre 2026",
+    season: "Décembre et Janvier 2027",
 
     introduction:
       "Des repas faits maison, préparés chez vous avec des produits bruts, locaux et de saison, adaptés à vos envies et à vos habitudes alimentaires",
 
     personalizationText:
-      "Chaque menu est personnalisé selon vos goûts, vos envies et votre organisation familiale.",
+      "Chaque menu est personnalisable selon vos goûts, vos envies et votre organisation familiale.",
 
     seasonalNote:
       "Les recettes évoluent au fil des saisons, des arrivages et des produits disponibles.",
@@ -164,7 +164,7 @@ window.menuConfig = {
     },
 
     cold: {
-      label: "Repas froid pour l'été de septembre !",
+      label: "Repas froid",
       symbol: "☀️",
       cssClass: "cold",
     },
@@ -176,7 +176,7 @@ window.menuConfig = {
     },
 
     spicy: {
-      label: "Légèrement relevé",
+      label: "Peut être plus relevé sur demande",
       symbol: "🌶️",
       cssClass: "spicy",
     },
@@ -222,23 +222,23 @@ window.menuConfig = {
 
       recipes: [
         {
-          name: "Taboulé",
-          tags: ["bestseller", "cold", "veggie"],
+          name: "Parmentier aux deux poissons (saumon et cabillaud)",
+          tags: ["bestseller"],
         },
 
         {
           name: "Tagliatelles aux poireaux, Parmesan et Coppa (façon \"carbonanara\")",
+          tags: ["bestseller"],
+        },
+
+        {
+          name: "Shitakés sauce normande (crème, cidre et champignons) et purée de céleri",
           tags: ["bestseller", "veggie"],
         },
 
         {
-          name: "Dahl de lentilles corail au lait de coco",
-          tags: ["bestseller", "veggie", "spicy"],
-        },
-
-        {
-          name: "Salade de tomates, concombre, pastèque, olives noires et fêta",
-          tags: ["bestseller", "cold", "veggie"],
+          name: "Crumble salé de poulet et légumes (potimarron, pommes de terre et carottes)",
+          tags: ["bestseller"],
         },
         
       ],
@@ -256,28 +256,28 @@ window.menuConfig = {
       recipes: [
         {
           name:
-            "Poulet façon grand-mère (avec légumes et pommes de terre)",
+            "Carbonade de boeuf et tagliatelles",
           tags: [],
         },
 
         {
           name:
-            "Poisson blanc vapeur, selon arrivage, tagliatelles de courgettes et quinoa",
+            "Pavé de truite, purée de patates douces et sauce de chou-fleur à la moutarde",
           tags: [],
         },
 
         {
-          name: "Mafé de poulet et boulgour",
+          name: "Poulet Yassa (oignons, citron, moutarde) et riz",
           tags: [],
         },
 
         {
-          name: "Rougail saucisse et riz",
-          tags: ["spicy"],
+          name: "Saucisses lentilles",
+          tags: [],
         },
 
         {
-          name: "Joues de porc au Cidre et pommes et écrasée de pommes de terre",
+          name: "Blanquette de veau et riz",
           tags: [],
         },
       ],
@@ -286,7 +286,7 @@ window.menuConfig = {
     {
       id: "quiches",
 
-      title: "Quiches avec salade",
+      title: "Quiches (pâte maison)",
 
       icon: "◒",
 
@@ -295,24 +295,24 @@ window.menuConfig = {
       recipes: [
         {
           name:
-            "Quiche aux courgettes et bleu d’Auvergne",
-          tags: ["veggie"],
+            "Quiche lorraine (lardons et fromage)",
+          tags: [],
         },
 
         {
-          name: "Quiche aux poireaux et saumon",
+          name: "Quiche aux épinards et saumon",
           tags: [],
         },
 
         {
           name:
-            "Quiche aux tomates et moutarde à l’ancienne",
+            "Quiche au potimarron et bleu d'Auvergne",
           tags: ["veggie"],
         },
 
         {
           name:
-            "Quiche au fenouil et fromage fondant",
+            "Quiche aux poireaux et fromage de chèvre",
           tags: ["veggie"],
         },
 
@@ -331,18 +331,18 @@ window.menuConfig = {
       recipes: [
         {
           name:
-            "Lasagnes de légumes du soleil et mozzarella",
+            "Lasagnes de Butternut et fromage à raclette",
           tags: ["veggie"],
         },
 
         {
-          name: "Lasagnes au bœuf et Comté",
+          name: "Tartiflette aux lardons et Reblochon",
           tags: [],
         },
 
         {
           name:
-            "Gratin de poireaux, pommes de terre et chèvre frais",
+            "Mac and cheese (pâtes au cheddar et sauce béchamel)",
           tags: ["veggie"],
         },
 
@@ -367,7 +367,7 @@ window.menuConfig = {
 
       recipes: [
         {
-          name: "Panna cotta et coulis de fruits d’été",
+          name: "Crumble aux pommes",
           tags: [],
         },
 
@@ -377,12 +377,12 @@ window.menuConfig = {
         },
 
         {
-          name: "Clafoutis aux pêches et amandes",
+          name: "Mousse au chocolat",
           tags: [],
         },
 
         {
-          name: "Crumble aux pommes",
+          name: "Tiramisu",
           tags: [],
         },
 
@@ -402,7 +402,11 @@ window.menuConfig = {
 
       recipes: [
         {
-          name: "Légumes d'été confits (ratatouille) et riz",
+          name: "Crumble de potimarrons et légumes racines (panais, carottes) au chèvre et noisettes",
+          tags: ["veggie"],
+        },
+        {
+          name: "Soupe épaisse de butternut et châtaignes",
           tags: ["veggie"],
         },
 
@@ -427,7 +431,7 @@ window.menuConfig = {
 
     items: [
       "veggie",
-      "cold",
+     /* "cold", */
       "spicy",
      /* "freezer",*/
      /* "bestseller", */
