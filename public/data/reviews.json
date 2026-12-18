@@ -1,0 +1,75 @@
+
+[
+  {
+    "image": "/images/avis-google/avis-google-01.jpg",
+    "alt": "Avis Google publié pour Fée Maison",
+    "enabled": true,
+    "order": 12
+  },
+  {
+    "image": "/images/avis-google/avis-google-02.jpg",
+    "alt": "Avis Google concernant les prestations de Fée Maison",
+    "enabled": true,
+    "order": 11
+  },
+  {
+    "image": "/images/avis-google/avis-google-03.jpg",
+    "alt": "Témoignage client publié sur la fiche Google de Fée Maison",
+    "enabled": true,
+    "order": 10
+  },
+  {
+    "image": "/images/avis-google/avis-google-04.jpg",
+    "alt": "Avis client publié sur Google pour Fée Maison",
+    "enabled": true,
+    "order": 9
+  },
+  {
+    "image": "/images/avis-google/avis-google-05.jpg",
+    "alt": "Avis Google sur les services de Fée Maison",
+    "enabled": true,
+    "order": 8
+  },
+  {
+    "image": "/images/avis-google/avis-google-06.jpg",
+    "alt": "Retour client publié sur la fiche Google de Fée Maison",
+    "enabled": true,
+    "order": 7
+  },
+  {
+    "image": "/images/avis-google/avis-google-07.jpg",
+    "alt": "Avis Google publié pour Fée Maison",
+    "enabled": true,
+    "order": 6
+  },
+  {
+    "image": "/images/avis-google/avis-google-08.jpg",
+    "alt": "Avis Google concernant les prestations de Fée Maison",
+    "enabled": true,
+    "order": 5
+  },
+  {
+    "image": "/images/avis-google/avis-google-09.jpg",
+    "alt": "Témoignage client publié sur la fiche Google de Fée Maison",
+    "enabled": true,
+    "order": 4
+  },
+  {
+    "image": "/images/avis-google/avis-google-10.jpg",
+    "alt": "Avis client publié sur Google pour Fée Maison",
+    "enabled": true,
+    "order": 3
+  },
+  {
+    "image": "/images/avis-google/avis-google-11.jpg",
+    "alt": "Avis Google sur les services de Fée Maison",
+    "enabled": true,
+    "order": 2
+  },
+  {
+    "image": "/images/avis-google/avis-google-12.jpg",
+    "alt": "Retour client publié sur la fiche Google de Fée Maison",
+    "enabled": true,
+    "order": 1
+  }
+]

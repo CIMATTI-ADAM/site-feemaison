@@ -15,34 +15,10 @@ import { siteConfig } from '../config/siteConfig';
 type GoogleReview = {
   image: string;
   alt: string;
+  enabled: boolean;
+  order: number;
 };
 
-const googleReviews: GoogleReview[] = [
-  {
-    image: '/images/avis-google/avis-google-01.jpg',
-    alt: 'Avis Google publié pour Fée Maison',
-  },
-  {
-    image: '/images/avis-google/avis-google-02.jpg',
-    alt: 'Avis Google concernant les prestations de Fée Maison',
-  },
-  {
-    image: '/images/avis-google/avis-google-03.jpg',
-    alt: 'Témoignage client publié sur la fiche Google de Fée Maison',
-  },
-  {
-    image: '/images/avis-google/avis-google-04.jpg',
-    alt: 'Avis client publié sur Google pour Fée Maison',
-  },
-  {
-    image: '/images/avis-google/avis-google-05.jpg',
-    alt: 'Avis Google sur les services de Fée Maison',
-  },
-  {
-    image: '/images/avis-google/avis-google-06.jpg',
-    alt: 'Retour client publié sur la fiche Google de Fée Maison',
-  },
-];
 
 const googleBusinessUrl =
   'https://maps.app.goo.gl/NaApVfbf6Ldjt5b68';
@@ -96,6 +72,42 @@ export function TestimonialCarousel() {
 
   const [hasOverflow, setHasOverflow] = useState(false);
   const [isPaused, setIsPaused] = useState(false);
+
+  const [googleReviews, setGoogleReviews] =
+  useState<GoogleReview[]>([]);
+
+/**
+ * Chargement des avis depuis le fichier reviews.json.
+ * Seuls les avis activés sont affichés.
+ * Les avis sont classés selon leur ordre.
+ */
+useEffect(() => {
+  fetch('/data/reviews.json', {
+    cache: 'no-store',
+  })
+    .then((response) => {
+      if (!response.ok) {
+        throw new Error(
+          'Impossible de charger les avis Google'
+        );
+      }
+
+      return response.json();
+    })
+    .then((reviews: GoogleReview[]) => {
+      const activeReviews = reviews
+        .filter((review) => review.enabled)
+        .sort((a, b) => a.order - b.order);
+
+      setGoogleReviews(activeReviews);
+    })
+    .catch((error) => {
+      console.error(
+        'Erreur de chargement des avis Google :',
+        error
+      );
+    });
+}, []);
 
   useSEO({
     title:
@@ -153,7 +165,7 @@ export function TestimonialCarousel() {
         updateOverflowState
       );
     };
-  }, [updateOverflowState]);
+  }, [updateOverflowState, googleReviews]);
 
   /**
    * Calcule la largeur d’une carte ainsi que l’espace entre deux cartes.
