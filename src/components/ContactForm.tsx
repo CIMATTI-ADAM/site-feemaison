@@ -104,31 +104,41 @@ export function ContactForm() {
     setErrorMessage('');
 
     try {
-      const apiUrl = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/send-contact`;
-      const response = await fetch(apiUrl, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${import.meta.env.VITE_SUPABASE_ANON_KEY}`,
-        },
-        body: JSON.stringify({
-          nom: data.nom,
-          prenom: data.prenom,
-          telephone: data.telephone,
-          email: data.email,
-          typeDemande: data.typeDemande,
-          sousType: data.sousType || null,
-          dateSouhaitee: data.dateSouhaitee,
-          nombrePersonnes: data.nombrePersonnes,
-          lieu: data.lieu,
-          message: data.message,
-        }),
-      });
 
-      if (!response.ok) {
-        const errBody = await response.json().catch(() => ({}));
-        throw new Error(errBody.error || `Erreur ${response.status}`);
-      }
+const apiUrl = '/send-contact.php';
+
+const response = await fetch(apiUrl, {
+  method: 'POST',
+  headers: {
+    'Content-Type': 'application/json',
+  },
+  body: JSON.stringify({
+    nom: data.nom,
+    prenom: data.prenom,
+    telephone: data.telephone,
+    email: data.email,
+    typeDemande: data.typeDemande,
+    sousType: data.sousType || '',
+    dateSouhaitee: data.dateSouhaitee,
+    nombrePersonnes: data.nombrePersonnes,
+    lieu: data.lieu,
+    message: data.message,
+    consentement: data.consentement,
+    website: data.website,
+  }),
+});
+
+
+
+const result = await response.json().catch(() => null);
+
+if (!response.ok || result?.success !== true) {
+  throw new Error(
+    result?.error ||
+    'Le message n’a pas pu être envoyé. Veuillez réessayer ou nous contacter par téléphone.'
+  );
+}
+
 
       setStatus('success');
       setData(initialData);
